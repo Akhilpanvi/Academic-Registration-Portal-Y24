@@ -87,7 +87,7 @@ export default function Admin() {
               id: "student-1",
               name: "Anirudh Varma",
               username: "98494XXXXX",
-              dateOfBirth: "2005-04-18",
+              dateOfBirth: "2007-01-01",
               universityEmail: "98494XXXXX@kluniversity.in",
               personalEmail: "anirudh.varma@gmail.com",
               mobileNumber: "98494XXXXX",
